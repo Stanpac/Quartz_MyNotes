@@ -13,7 +13,7 @@ All of my projects are listed below. You will find a quick overview here and a d
 
 <div class="card">
 <a href="/Projects/unrealUnannouncedProject">
-<img class="card-img-top" src="/Projects/Assets/BlackBackground.jpg" alt="Unreal Unannounced project">
+<img class="card-img-top" src="/Projects/Assets/UnrealEngine.jpg" alt="Unreal Unannounced project">
 <div class="card-body">
 
 ### Unreal Unannounced Project
@@ -52,7 +52,7 @@ Lead programmer
 
 <div class="card">
 <a href="/Projects/unannouncedProject">
-<img class="card-img-top" src="/Projects/Assets/BlackBackground.jpg" alt="Unannounced project">
+<img class="card-img-top" src="/Projects/Assets/UnrealEngine.jpg" alt="Unannounced project">
 <div class="card-body">
 
 ### Unannounced Project
